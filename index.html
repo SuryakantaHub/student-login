@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Campus Placement Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🎓 Smart Campus Placement Portal</h1>
+        <nav>
+            <button onclick="showSection('home')">Home</button>
+            <button onclick="showSection('student')">Student Dashboard</button>
+            <button onclick="showSection('admin')">Admin Panel</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="active">
+            <h2>Welcome to Smart Campus Portal</h2>
+            <p>Assess your skills, update your academic profile, and apply for upcoming placement drives seamlessly.</p>
+        </section>
+
+        <!-- Student Section -->
+        <section id="student">
+            <h2>Student Dashboard</h2>
+            <form id="studentForm">
+                <input type="text" id="name" placeholder="Full Name" required>
+                <input type="email" id="email" placeholder="Email Address" required>
+                <input type="number" step="0.01" id="cgpa" placeholder="CGPA (e.g. 8.5)" required>
+                <input type="text" id="skills" placeholder="Skills (e.g. Java, Python, HTML)" required>
+                <button type="submit">Save Profile</button>
+            </form>
+            <div id="studentMsg"></div>
+        </section>
+
+        <!-- Admin Section -->
+        <section id="admin">
+            <h2>Admin / T&P Cell Panel</h2>
+            <button onclick="loadStudents()">Fetch Registered Students</button>
+            <ul id="studentList"></ul>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
